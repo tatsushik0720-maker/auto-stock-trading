@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_date": "2026-11-30",
-  "equity": 500000.0,
-  "deposited": 500000.0,
+  "last_date": "2026-12-01",
+  "equity": 510000.0,
+  "deposited": 510000.0,
   "settings": {
     "symbols": {
       "1321.T": 10,
@@ -26,34 +26,34 @@
     "1321.T": {
       "symbol": "1321.T",
       "lot": 10,
-      "cash": 250000.0,
-      "deposited": 250000.0,
+      "cash": 255000.0,
+      "deposited": 255000.0,
       "shares": 0,
       "cost": 0.0,
       "avg_cost": 0.0,
       "last_month": [
         2026,
-        11
+        12
       ],
       "pending": null,
-      "last_date": "2026-11-30",
-      "last_close": 624.7000122070312
+      "last_date": "2026-12-01",
+      "last_close": 628.2999877929688
     },
     "1306.T": {
       "symbol": "1306.T",
       "lot": 10,
-      "cash": 250000.0,
-      "deposited": 250000.0,
+      "cash": 255000.0,
+      "deposited": 255000.0,
       "shares": 0,
       "cost": 0.0,
       "avg_cost": 0.0,
       "last_month": [
         2026,
-        11
+        12
       ],
-      "pending": null,
-      "last_date": "2026-11-30",
-      "last_close": 407.8999938964844
+      "pending": "BUY",
+      "last_date": "2026-12-01",
+      "last_close": 411.0
     }
   },
   "tax": {

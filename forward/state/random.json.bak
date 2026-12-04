@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-02",
   "equity": 510000.0,
   "deposited": 510000.0,
   "settings": {
@@ -41,8 +41,8 @@
         12
       ],
       "pending": null,
-      "last_date": "2026-12-01",
-      "last_close": 628.2999877929688
+      "last_date": "2026-12-02",
+      "last_close": 632.0999755859375
     },
     "1306.T": {
       "symbol": "1306.T",
@@ -57,8 +57,8 @@
         12
       ],
       "pending": null,
-      "last_date": "2026-12-01",
-      "last_close": 411.0
+      "last_date": "2026-12-02",
+      "last_close": 411.8999938964844
     }
   },
   "tax": {

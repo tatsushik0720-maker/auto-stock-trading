@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_date": "2026-12-08",
-  "equity": 507195.7452307129,
+  "last_date": "2026-12-11",
+  "equity": 489281.74742797855,
   "deposited": 510000.0,
   "settings": {
     "symbols": {
@@ -34,8 +34,8 @@
         12
       ],
       "pending": "BUY",
-      "last_date": "2026-12-08",
-      "last_close": 625.0
+      "last_date": "2026-12-11",
+      "last_close": 599.9000244140625
     },
     "1306.T": {
       "symbol": "1306.T",
@@ -50,8 +50,8 @@
         12
       ],
       "pending": "BUY",
-      "last_date": "2026-12-08",
-      "last_close": 409.6000061035156
+      "last_date": "2026-12-11",
+      "last_close": 396.8999938964844
     }
   },
   "tax": {

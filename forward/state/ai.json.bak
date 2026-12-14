@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "last_date": "2026-12-07",
-  "equity": 511303.74478820805,
+  "last_date": "2026-12-08",
+  "equity": 508262.83078063966,
   "deposited": 510000.0,
   "settings": {
     "symbols": {
@@ -40,30 +40,30 @@
         12
       ],
       "pending": null,
-      "last_date": "2026-12-07",
-      "last_close": 620.0999755859375
+      "last_date": "2026-12-08",
+      "last_close": 625.0
     },
     "1306.T": {
       "symbol": "1306.T",
       "lot": 10,
-      "cash": 2622.304863281286,
+      "cash": 253285.39842407228,
       "deposited": 255000.0,
-      "shares": 620,
-      "cost": 256688.43578796386,
-      "avg_cost": 414.0136061096191,
+      "shares": 0,
+      "cost": 0.0,
+      "avg_cost": 0.0,
       "last_month": [
         2026,
         12
       ],
-      "pending": "SELL",
-      "last_date": "2026-12-07",
-      "last_close": 409.20001220703125
+      "pending": null,
+      "last_date": "2026-12-08",
+      "last_close": 409.6000061035156
     }
   },
   "tax": {
     "rate": 0.0,
     "year": 2026,
-    "realized": 4288.173007812526,
+    "realized": -1737.1692193603376,
     "paid": 0.0,
     "by_year": {}
   }
